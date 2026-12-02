@@ -1,0 +1,219 @@
+{
+    "nav": {
+        "label": "Navegação principal",
+        "features": "Recursos",
+        "demo": "Como funciona",
+        "plans": "Planos",
+        "login": "Entrar",
+        "start": "Começar grátis"
+    },
+    "landing": {
+        "hero": {
+            "eyebrow": "QA com IA direto no seu repositório",
+            "heading": "Cada pull request testado",
+            "highlight": "antes de chegar em produção.",
+            "description": "O QiA lê o código do seu produto, escreve os testes que faltam e revisa cada PR rodando esses testes no seu GitHub. Você faz o merge sabendo que os fluxos que importam continuam funcionando.",
+            "primary": "Começar com {credits} créditos grátis",
+            "secondary": "Ver planos",
+            "note": "Sem cartão de crédito. Instala no GitHub em minutos."
+        },
+        "pain": {
+            "heading": "A dor que todo time de produto conhece",
+            "description": "Testar à mão não escala, escrever testes ninguém tem tempo, e o bug sempre aparece em produção, no pior momento.",
+            "items": {
+                "regression": {
+                    "title": "Um fluxo crítico quebrou e ninguém viu",
+                    "description": "Uma mudança pequena passa na revisão de código e derruba o cadastro, o login ou o pagamento. Quem descobre é o usuário."
+                },
+                "time": {
+                    "title": "Testes que nunca saem do backlog",
+                    "description": "Escrever e manter testes end-to-end custa dias de desenvolvimento que o time prefere gastar em features."
+                },
+                "qa": {
+                    "title": "QA manual virou gargalo",
+                    "description": "Cada deploy espera alguém clicar em tudo de novo. A entrega atrasa e, mesmo assim, algo escapa."
+                }
+            }
+        },
+        "features": {
+            "heading": "O que o QiA faz por você",
+            "description": "Um QA que entende o seu código, trabalha em cada PR e não cansa.",
+            "items": {
+                "analysis": {
+                    "title": "Análise do projeto",
+                    "description": "Lê o repositório, mapeia telas e fluxos críticos e escreve a suíte de testes base do produto."
+                },
+                "review": {
+                    "title": "Revisão de pull requests",
+                    "description": "Escreve testes para o que a PR mudou, roda no GitHub Actions e publica o resultado na própria PR."
+                },
+                "triage": {
+                    "title": "Triagem de falhas com IA",
+                    "description": "Quando um teste falha, explica a causa provável e diferencia bug real de teste desatualizado."
+                },
+                "monitoring": {
+                    "title": "Monitoramento contínuo",
+                    "description": "A suíte acompanha o produto a cada mudança e os problemas ficam organizados em um só lugar."
+                },
+                "repo": {
+                    "title": "Tudo no seu repositório",
+                    "description": "Os testes rodam no seu CI, com o seu código. Nada de script injetado na sua aplicação."
+                },
+                "fair": {
+                    "title": "Paga pelo que entrega",
+                    "description": "Créditos por ação, com devolução automática quando a IA não entrega o resultado."
+                }
+            }
+        },
+        "demo": {
+            "heading": "Veja na prática",
+            "description": "Exemplos do que o QiA entrega em cada etapa.",
+            "tabsLabel": "Exemplos de funcionamento",
+            "tabs": {
+                "analysis": "Análise do projeto",
+                "review": "Revisão de PR",
+                "triage": "Triagem de falha"
+            },
+            "analysis": {
+                "title": "Plano de testes · meu-app",
+                "status": "Análise concluída",
+                "summary": "12 telas mapeadas · 18 cenários escritos",
+                "scenarios": {
+                    "signup": "Criar conta e confirmar e-mail",
+                    "login": "Entrar com e-mail e senha",
+                    "reset": "Redefinir senha com link expirado",
+                    "export": "Exportar relatório em CSV"
+                },
+                "critical": "Crítico",
+                "covered": "Coberto",
+                "footer": "Os testes vão para uma PR no seu repositório, prontos para rodar no GitHub Actions."
+            },
+            "review": {
+                "title": "feat: limite de usuários por plano",
+                "pr": "#482 · aberto por você",
+                "check": "QiA · Revisão de PR",
+                "checkStatus": "3 testes escritos · 2 passaram · 1 falhou",
+                "tests": {
+                    "limit": "Bloqueia convite acima do limite do plano",
+                    "below": "Permite convite dentro do limite",
+                    "counter": "Contador de vagas na tela de equipe"
+                },
+                "comment": "O contador de vagas ainda mostra o limite antigo depois que o plano muda. Corrija antes do merge.",
+                "verdict": "Mudanças solicitadas"
+            },
+            "triage": {
+                "title": "Contador de vagas na tela de equipe",
+                "kind": "Bug real",
+                "cause": "Causa provável",
+                "causeText": "O componente TeamSeats lê o limite de usuários de um valor em cache, sem considerar a troca de plano.",
+                "where": "Onde",
+                "whereText": "src/team/TeamSeats.vue:42",
+                "evidence": "Evidência",
+                "evidenceText": "Esperado 10 vagas · Recebido 5 vagas",
+                "suggestion": "Sugestão",
+                "suggestionText": "Usar o limite retornado pela API da assinatura ao montar o contador."
+            }
+        },
+        "steps": {
+            "heading": "Começa em três passos",
+            "items": {
+                "install": {
+                    "title": "Conecte o GitHub",
+                    "description": "Instale o app do QiA e escolha o repositório."
+                },
+                "analyze": {
+                    "title": "Deixe a IA analisar",
+                    "description": "O QiA entende o produto e propõe a suíte de testes base."
+                },
+                "review": {
+                    "title": "Abra PRs tranquilo",
+                    "description": "Cada PR ganha testes e um veredito antes do merge."
+                }
+            }
+        },
+        "plans": {
+            "heading": "Planos simples, sem surpresa"
+        },
+        "cta": {
+            "heading": "Seu próximo deploy pode ser o mais tranquilo.",
+            "description": "Comece com {credits} créditos grátis e veja o QiA revisar a sua próxima PR.",
+            "button": "Criar conta grátis"
+        }
+    },
+    "plans": {
+        "trial": "Comece grátis com {credits} créditos, sem cartão.",
+        "choose": "Começar com o {plan}",
+        "costs": {
+            "credits": "{count} créditos"
+        },
+        "howItWorks": {
+            "title": "Como funcionam os créditos",
+            "description": "Você paga pelo que o QiA entrega, não pelo tamanho do seu código. Cada ação tem um preço fixo em créditos.",
+            "actions": {
+                "project_analysis": {
+                    "title": "Análise do projeto",
+                    "description": "O QiA lê o código, entende o app e escreve a suíte de testes base. Cobrada a cada plano de testes gerado."
+                },
+                "pull_request_review": {
+                    "title": "Revisão de pull request",
+                    "description": "Testes escritos para as mudanças da PR, execução no GitHub e triagem das falhas. Cobrada a cada revisão e a cada \"rodar de novo\"."
+                },
+                "scenario_test": {
+                    "title": "Teste avulso",
+                    "description": "Quando você ativa um cenário sem código ou pede \"gerar de novo\". Os testes escritos pela análise e pelas revisões já estão pagos."
+                }
+            },
+            "rules": {
+                "refund": {
+                    "title": "Falhou por nossa causa? Os créditos voltam.",
+                    "description": "Se a IA não responder ou a ação não entregar o resultado, os créditos são devolvidos automaticamente."
+                },
+                "expiry": {
+                    "title": "Os créditos do plano renovam todo mês.",
+                    "description": "Eles valem até o fim do mês e não acumulam. Os créditos avulsos valem por 12 meses."
+                },
+                "noBalance": {
+                    "title": "Sem saldo, seu merge nunca fica bloqueado.",
+                    "description": "A revisão da PR termina como neutra, com o motivo no GitHub. Você recebe um e-mail aos 80% e aos 100% de uso."
+                }
+            }
+        }
+    },
+    "footer": {
+        "tagline": "QA com IA para times de software."
+    },
+    "pricing": {
+        "description": "Todos os planos têm as mesmas funcionalidades. O que muda é a quantidade de créditos por mês e de projetos ativos.",
+        "cycles": {
+            "label": "Forma de cobrança",
+            "monthly": "Mensal",
+            "yearly": "Anual"
+        },
+        "yearlyDiscount": "2 meses grátis",
+        "perMonth": "por mês",
+        "perYear": "por ano",
+        "yearlyEquivalent": "equivale a {price} por mês",
+        "popular": "Mais escolhido",
+        "names": {
+            "starter": "Starter",
+            "pro": "Pro",
+            "scale": "Scale"
+        },
+        "taglines": {
+            "starter": "Para um produto com um repositório e poucas PRs por semana.",
+            "pro": "Para times que abrem PRs todos os dias em mais de um projeto.",
+            "scale": "Para empresas com muitos projetos e um fluxo intenso de PRs."
+        },
+        "features": {
+            "credits": "{count} créditos por mês",
+            "equivalent": "≈ {reviews} revisões de PR ou {analyses} análises",
+            "project": "{count} projeto ativo",
+            "projects": "{count} projetos ativos",
+            "unlimitedProjects": "Projetos ilimitados",
+            "included": "Análise, revisão de PRs, monitoramento e triagem com IA",
+            "support": "Suporte prioritário"
+        },
+        "payment": "Pagamento por Pix, boleto ou cartão, na fatura segura do Asaas."
+    },
+    "copyright": "© {year} {appName}"
+}

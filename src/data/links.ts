@@ -1,0 +1,22 @@
+const appUrl = import.meta.env.VITE_APP_URL.replace(/\/$/, '');
+
+/** Destinos fora do site: o app do QiA. */
+export const APP_LINKS = {
+    login: `${appUrl}/login`,
+    register: `${appUrl}/register`,
+};
+
+/** Seções da página, navegadas por âncora. */
+export const SECTIONS = {
+    features: 'recursos',
+    demo: 'como-funciona',
+    plans: 'planos',
+} as const;
+
+/** Real a partir de centavos. */
+export const formatCents = (cents: number) =>
+    new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(cents / 100);
+
+export const formatNumber = (value: number) => new Intl.NumberFormat('pt-BR').format(value);
+
+export const APP_NAME = 'QiA';

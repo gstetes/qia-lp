@@ -1,0 +1,11 @@
+import vue from '@vitejs/plugin-vue';
+import { fileURLToPath, URL } from 'node:url';
+import { defineConfig } from 'vite';
+
+// Site estático de página única: as seções são navegadas por âncoras.
+export default defineConfig({
+    plugins: [vue()],
+    resolve: {
+        alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
+    },
+});

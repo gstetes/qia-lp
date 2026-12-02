@@ -1,0 +1,27 @@
+{
+    "name": "qia-lp",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vue-tsc --build && vite build",
+        "preview": "vite preview",
+        "typecheck": "vue-tsc --build"
+    },
+    "dependencies": {
+        "lucide-vue-next": "^1.0.0",
+        "vue": "^3.5.43",
+        "vue-i18n": "^11.4.13"
+    },
+    "devDependencies": {
+        "@types/node": "^26.6.4",
+        "@vitejs/plugin-vue": "^6.0.9",
+        "@vue/tsconfig": "^0.9.1",
+        "autoprefixer": "^10.4.20",
+        "postcss": "^8.4.47",
+        "tailwindcss": "^3.4.13",
+        "typescript": "~6.0.3",
+        "vite": "^6.0.11",
+        "vue-tsc": "^3.3.12"
+    }
+}
